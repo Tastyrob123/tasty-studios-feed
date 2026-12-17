@@ -1,0 +1,681 @@
+{
+ "bio": [
+  "Tasty Studios",
+  "Digital Hospitality Studio",
+  "Websites, Werkzeuge und KI für Hotels und Restaurants.",
+  "Hamburg.",
+  "Anfragen per DM."
+ ],
+ "posts": [
+  {
+   "n": 1,
+   "woche": 1,
+   "tag": "Mo",
+   "datum": "04.01.2027",
+   "format": "Reel",
+   "art": "Textfeld",
+   "kapitel": "Wer wir sind",
+   "titel": "Wird Ihr Hotel von KI gelesen?",
+   "files": [
+    "01.jpg"
+   ],
+   "cap": "Eine Familie plant ihre Ferien und fragt eine KI, welches Hotel passt. Die KI antwortet mit dem, was sie über ein Haus lesen kann.\n\nWird Ihr Hotel von KI gelesen? Und wenn ja, was?",
+   "film": "Liegt vor: «Eine Familie plant ihre Ferien», 30 Sekunden, Hochformat (ki-video-familienszene/kino.mp4).",
+   "hinweis": ""
+  },
+  {
+   "n": 2,
+   "woche": 1,
+   "tag": "Mi",
+   "datum": "06.01.2027",
+   "format": "Karussell",
+   "art": "Foto mit Titel",
+   "kapitel": "Wer wir sind",
+   "titel": "Wir sind Tasty Studios.",
+   "files": [
+    "02.jpg",
+    "02-2.jpg",
+    "02-3.jpg",
+    "02-4.jpg",
+    "02-5.jpg"
+   ],
+   "cap": "Tasty Studios ist ein Studio aus Hamburg. Wir bauen Websites für Hotels und Restaurants, gestalten das Haus dazu und geben dem Team Werkzeuge, mit denen es Karten, Drucksachen und Website selbst ändert.\n\nGegründet von Anna Llorens und Robert Reff.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 3,
+   "woche": 1,
+   "tag": "Fr",
+   "datum": "08.01.2027",
+   "format": "Einzelbild",
+   "art": "Zeichen",
+   "kapitel": "Wer wir sind",
+   "titel": "Unser Zeichen ist der Anker.",
+   "files": [
+    "03.jpg"
+   ],
+   "cap": "Unser Zeichen ist der Anker. Sie sehen ihn ab jetzt auf allem, was von uns kommt.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 4,
+   "woche": 2,
+   "tag": "Mo",
+   "datum": "11.01.2027",
+   "format": "Einzelbild",
+   "art": "Panorama",
+   "kapitel": "Wer wir sind",
+   "titel": "Hamburg.",
+   "files": [
+    "04.jpg"
+   ],
+   "cap": "Hamburg. Hier ist Tasty Studios zu Hause.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 5,
+   "woche": 2,
+   "tag": "Mi",
+   "datum": "13.01.2027",
+   "format": "Reel",
+   "art": "Panorama",
+   "kapitel": "Wer wir sind",
+   "titel": "Ein Gang durch unsere Website.",
+   "files": [
+    "05.jpg"
+   ],
+   "cap": "Auf unserer Website steht, was wir für Hotels und Restaurants bauen, welche Werkzeuge das Team bekommt und wer wir sind.",
+   "film": "Noch aufzunehmen (am Mac, kostenlos): unsere eigene Website von oben nach unten, 20 bis 30 Sekunden.",
+   "hinweis": ""
+  },
+  {
+   "n": 6,
+   "woche": 2,
+   "tag": "Fr",
+   "datum": "15.01.2027",
+   "format": "Karussell",
+   "art": "Panorama",
+   "kapitel": "Wer wir sind",
+   "titel": "Anna Llorens und Robert Reff.",
+   "files": [
+    "06.jpg",
+    "06-2.jpg",
+    "06-3.jpg",
+    "06-4.jpg",
+    "06-5.jpg"
+   ],
+   "cap": "Anna Llorens kommt aus der Hotellerie, zuletzt als stellvertretende Direktorin. Robert Reff hat Restaurants geführt, als General Manager mit rund 120 Mitarbeitenden.\n\nZusammen sind das 25 Jahre in Hotels und Restaurants.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 7,
+   "woche": 3,
+   "tag": "Mo",
+   "datum": "18.01.2027",
+   "format": "Karussell",
+   "art": "Vier Bilder",
+   "kapitel": "Wer wir sind",
+   "titel": "Unser Angebot hat vier Teile.",
+   "files": [
+    "07.jpg",
+    "07-2.jpg",
+    "07-3.jpg",
+    "07-4.jpg",
+    "07-5.jpg"
+   ],
+   "cap": "Eine Website ist bei uns ein Teil von vieren. Dazu kommen die Gestaltung des Hauses, die Werkzeuge für Ihr Team und die Betreuung nach dem Start.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 8,
+   "woche": 3,
+   "tag": "Mi",
+   "datum": "20.01.2027",
+   "format": "Einzelbild",
+   "art": "Gerahmtes Foto",
+   "kapitel": "Wer wir sind",
+   "titel": "Wir arbeiten für Hotels und Restaurants.",
+   "files": [
+    "08.jpg"
+   ],
+   "cap": "Wir arbeiten für Hotels und Restaurants. Das kann ein einzelnes Haus sein oder eine Familie, die mehrere Häuser führt.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 9,
+   "woche": 3,
+   "tag": "Fr",
+   "datum": "22.01.2027",
+   "format": "Reel",
+   "art": "Foto mit Titel",
+   "kapitel": "Wer wir sind",
+   "titel": "TIDE ist unser Beispielhaus.",
+   "files": [
+    "09.jpg"
+   ],
+   "cap": "TIDE ist ein Hotel am Elbstrand von Övelgönne mit 32 Zimmern, und es existiert nur bei uns. Wir haben das Haus erfunden, damit wir an einem vollständigen Beispiel zeigen können, was wir für ein Hotel bauen: Website, Markenbuch und Werkzeuge.",
+   "film": "Noch aufzunehmen (am Mac, kostenlos): die Website von TIDE von oben nach unten, 20 bis 30 Sekunden.",
+   "hinweis": ""
+  },
+  {
+   "n": 10,
+   "woche": 4,
+   "tag": "Mo",
+   "datum": "25.01.2027",
+   "format": "Reel",
+   "art": "Gerät",
+   "kapitel": "Wer wir sind",
+   "titel": "Was Gäste sehen, ist nur die Hälfte.",
+   "files": [
+    "10.jpg"
+   ],
+   "cap": "Hinter der Website von TIDE liegt das Kontrollpanel. Dort ändert das Team Karten, Preise, Texte und Drucksachen selbst.",
+   "film": "Noch aufzunehmen (am Mac, kostenlos): das Kontrollpanel von TIDE, einmal durch die drei Bündel.",
+   "hinweis": ""
+  },
+  {
+   "n": 11,
+   "woche": 4,
+   "tag": "Mi",
+   "datum": "27.01.2027",
+   "format": "Karussell",
+   "art": "Foto",
+   "kapitel": "Wer wir sind",
+   "titel": "Wir gehen den Weg Ihres Gastes.",
+   "files": [
+    "11.jpg",
+    "11-2.jpg",
+    "11-3.jpg",
+    "11-4.jpg",
+    "11-5.jpg"
+   ],
+   "cap": "Bevor wir eine Hotel-Website bauen, gehen wir den Weg des Gastes einmal ganz aus seiner Sicht. Was fragt er sich wann, und wo kann ihm die Seite helfen?\n\nDaraus entstehen vier Stationen. Welche davon zu Ihrem Haus passen, entscheiden wir gemeinsam.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 12,
+   "woche": 4,
+   "tag": "Fr",
+   "datum": "29.01.2027",
+   "format": "Einzelbild",
+   "art": "Foto und Feld",
+   "kapitel": "Wer wir sind",
+   "titel": "Unsere Farben und Schriften.",
+   "files": [
+    "12.jpg"
+   ],
+   "cap": "Dunkles Blau, Creme, Taupe und ein Rot, das wir sparsam einsetzen. Titel setzen wir in der Antonio, Text in der Instrument Sans, kleine Zeilen in der DM Mono.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 13,
+   "woche": 5,
+   "tag": "Mo",
+   "datum": "01.02.2027",
+   "format": "Einzelbild",
+   "art": "Bullauge",
+   "kapitel": "Was wir bauen",
+   "titel": "Gastfreundschaft beginnt heute auf einem Bildschirm.",
+   "files": [
+    "13.jpg"
+   ],
+   "cap": "Viele Gäste sehen ein Haus zum ersten Mal auf dem Telefon. Dort entscheiden sie, ob sie anfragen.\n\nDeshalb bauen wir eine Website mit derselben Sorgfalt, mit der ein Haus am Abend den Tisch deckt.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 14,
+   "woche": 5,
+   "tag": "Mi",
+   "datum": "03.02.2027",
+   "format": "Reel",
+   "art": "Foto mit Titel",
+   "kapitel": "Was wir bauen",
+   "titel": "Jeder Besuch der Website steht im Besucherbuch.",
+   "files": [
+    "14.jpg"
+   ],
+   "cap": "Das Besucherbuch zeigt, über welche Seite die Gäste kamen, zum Beispiel Google, Instagram oder Booking.com, zu welcher Uhrzeit und mit welchem Gerät. Und welche Seiten sie am meisten ansehen.",
+   "film": "Liegt vor: Werkzeug-Film tide-besucher.mp4, 12 Sekunden (Querformat, für das Reel auf 9:16 setzen).",
+   "hinweis": ""
+  },
+  {
+   "n": 15,
+   "woche": 5,
+   "tag": "Fr",
+   "datum": "05.02.2027",
+   "format": "Karussell",
+   "art": "Textfeld",
+   "kapitel": "Was wir bauen",
+   "titel": "Drei Bündel im Kontrollpanel.",
+   "files": [
+    "15.jpg",
+    "15-2.jpg",
+    "15-3.jpg",
+    "15-4.jpg"
+   ],
+   "cap": "Die Werkzeuge im Kontrollpanel sind in drei Bündel geordnet. Jedes Bündel fasst die Werkzeuge für einen Bereich des Hauses zusammen: Marketing, Sales und F&B.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 16,
+   "woche": 6,
+   "tag": "Mo",
+   "datum": "08.02.2027",
+   "format": "Karussell",
+   "art": "Panorama",
+   "kapitel": "Was wir bauen",
+   "titel": "Woher die Farben von TIDE kommen.",
+   "files": [
+    "16.jpg",
+    "16-2.jpg",
+    "16-3.jpg",
+    "16-4.jpg",
+    "16-5.jpg"
+   ],
+   "cap": "Die Farben eines Hauses messen wir in seinen Bildern. Bei TIDE sind sechs Töne in einem einzigen Bild gemessen, dem Garten am Elbhang. Vier Akzente kommen aus den Hotelbildern, darunter die Blaue Stunde und das Licht der Laternen.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 17,
+   "woche": 6,
+   "tag": "Mi",
+   "datum": "10.02.2027",
+   "format": "Einzelbild",
+   "art": "Panorama",
+   "kapitel": "Was wir bauen",
+   "titel": "Jedes Haus bekommt eine eigene Website.",
+   "files": [
+    "17.jpg"
+   ],
+   "cap": "TIDE steht am Elbstrand von Övelgönne, gebaut aus Kalkputz, Teak und Reet. Daraus ist die Website gemacht: Ihre Farben sind in den Bildern des Hauses gemessen, ihre Bögen stehen an der Fassade.\n\nFür ein anderes Haus sähe sie anders aus.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 18,
+   "woche": 6,
+   "tag": "Fr",
+   "datum": "12.02.2027",
+   "format": "Reel",
+   "art": "Panorama",
+   "kapitel": "Was wir bauen",
+   "titel": "Ein neuer Preis steht auf Karte, Flyer und Website.",
+   "files": [
+    "18.jpg"
+   ],
+   "cap": "Das Team ändert den Preis einmal, direkt auf der Karte. Beim Veröffentlichen entstehen das PDF für die Druckerei, die Flyer und Aushänge und die Seite der Karte auf der Website, alle mit dem neuen Preis.",
+   "film": "Liegt vor: Werkzeug-Film tide-speisekarten.mp4 (Querformat, für das Reel auf 9:16 setzen).",
+   "hinweis": ""
+  },
+  {
+   "n": 19,
+   "woche": 7,
+   "tag": "Mo",
+   "datum": "15.02.2027",
+   "format": "Reel",
+   "art": "Gerät",
+   "kapitel": "Was wir bauen",
+   "titel": "Das Markenbuch von KINILAW.",
+   "files": [
+    "19.jpg"
+   ],
+   "cap": "Im Markenbuch liegen Logo, Farben, Schriften und Fotos eines Hauses. Sticker, Drucksachen und Instagram-Vorlagen holen sie von dort.\n\nHier das Markenbuch unseres Beispielrestaurants KINILAW.",
+   "film": "Liegt vor: Werkzeug-Film kinilaw-markenbuch.mp4 (Querformat, für das Reel auf 9:16 setzen).",
+   "hinweis": ""
+  },
+  {
+   "n": 20,
+   "woche": 7,
+   "tag": "Mi",
+   "datum": "17.02.2027",
+   "format": "Karussell",
+   "art": "Foto mit Titel",
+   "kapitel": "Was wir bauen",
+   "titel": "So sieht ein Restaurant bei uns aus.",
+   "files": [
+    "20.jpg",
+    "20-2.jpg",
+    "20-3.jpg",
+    "20-4.jpg",
+    "20-5.jpg"
+   ],
+   "cap": "KINILAW ist unser Beispielrestaurant: roher Fisch in Kokosessig und Calamansi, auf Siargao und in Hamburg. Website, Markenbuch und Kontrollpanel sind für dieses eine Haus gebaut.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 21,
+   "woche": 7,
+   "tag": "Fr",
+   "datum": "19.02.2027",
+   "format": "Einzelbild",
+   "art": "Foto und Feld",
+   "kapitel": "Was wir bauen",
+   "titel": "62 Vorlagen für die Drucksachen von TIDE.",
+   "files": [
+    "21.jpg"
+   ],
+   "cap": "Für TIDE liegen 62 Vorlagen in 15 Arten bereit. Das Team wählt eine aus, zum Beispiel den Aushang, und ändert Foto, Titel und Format. Ein Klick speichert das PDF für die Druckerei mit 3 mm Beschnitt.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 22,
+   "woche": 8,
+   "tag": "Mo",
+   "datum": "22.02.2027",
+   "format": "Einzelbild",
+   "art": "Foto mit Titel",
+   "kapitel": "Was wir bauen",
+   "titel": "Der Chat antwortet mit Ihren Sätzen.",
+   "files": [
+    "22.jpg"
+   ],
+   "cap": "Der Chat auf der Website bedankt sich, zeigt dem Gast eine Auswahl mit Bildern und antwortet mit den Sätzen, die Ihr Team eingetragen hat.\n\nEr läuft ohne KI und kostet nichts pro Frage.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 23,
+   "woche": 8,
+   "tag": "Mi",
+   "datum": "24.02.2027",
+   "format": "Reel",
+   "art": "Gerät",
+   "kapitel": "Was wir bauen",
+   "titel": "Im Anfragen-Postfach steht, was Gäste im Chat fragen.",
+   "files": [
+    "23.jpg"
+   ],
+   "cap": "Alle Fragen aus dem Chat liegen im Anfragen-Postfach, nach Thema geordnet. Am Morgen sieht das Team, welche Gäste einen Kontakt hinterlassen haben und welche Fragen noch auf eine Antwort warten.",
+   "film": "Liegt vor: Werkzeug-Film tide-anfragen.mp4 (Querformat, für das Reel auf 9:16 setzen).",
+   "hinweis": ""
+  },
+  {
+   "n": 24,
+   "woche": 8,
+   "tag": "Fr",
+   "datum": "26.02.2027",
+   "format": "Karussell",
+   "art": "Bogenfenster",
+   "kapitel": "Was wir bauen",
+   "titel": "Was nach dem Start passiert.",
+   "files": [
+    "24.jpg",
+    "24-2.jpg",
+    "24-3.jpg"
+   ],
+   "cap": "Nach dem Start bleiben wir. Wir pflegen und sichern die Seite, passen sie an die Saison an und prüfen, was ChatGPT über Ihr Haus antwortet.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 25,
+   "woche": 9,
+   "tag": "Mo",
+   "datum": "01.03.2027",
+   "format": "Karussell",
+   "art": "Textfeld",
+   "kapitel": "Die KI liest mit",
+   "titel": "Gäste fragen heute eine KI, bevor sie buchen.",
+   "files": [
+    "25.jpg",
+    "25-2.jpg",
+    "25-3.jpg",
+    "25-4.jpg"
+   ],
+   "cap": "Viele Gäste fragen heute ChatGPT oder Gemini, bevor sie buchen. Die antworten mit dem, was sie über ein Haus lesen können. Steht das Wichtige nur im Bild oder in einer PDF, nehmen sie fremde Quellen.\n\nDeshalb bauen wir jede Website so, dass auch eine KI sie lesen kann.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 26,
+   "woche": 9,
+   "tag": "Mi",
+   "datum": "03.03.2027",
+   "format": "Einzelbild",
+   "art": "Foto und Feld",
+   "kapitel": "Die KI liest mit",
+   "titel": "46 % der Hotels wurden kein einziges Mal genannt.",
+   "files": [
+    "26.jpg"
+   ],
+   "cap": "Die Agentur Online Birds hat ausgewertet, wie oft KI-Assistenten die 1.643 Mitgliedsbetriebe der ÖHV nennen. Fast die Hälfte, 46 Prozent, kam in den Antworten kein einziges Mal vor.\n\nQuelle: Leadersnet, 8. Dezember 2026.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 27,
+   "woche": 9,
+   "tag": "Fr",
+   "datum": "05.03.2027",
+   "format": "Reel",
+   "art": "Foto",
+   "kapitel": "Die KI liest mit",
+   "titel": "Das liest eine KI auf der Website von TIDE.",
+   "files": [
+    "27.jpg"
+   ],
+   "cap": "KI-Assistenten antworten mit dem, was sie lesen können. Auf der Website von TIDE steht deshalb als Text, was ein Gast wissen will: 32 Zimmer, alle mit Blick auf die Elbe, und ein Steg aus Teak, der 80 Meter ins Wasser führt.",
+   "film": "Noch aufzunehmen (am Mac, kostenlos): die Startseite von TIDE, erst wie der Gast sie sieht, dann nur ihr Text.",
+   "hinweis": ""
+  },
+  {
+   "n": 28,
+   "woche": 10,
+   "tag": "Mo",
+   "datum": "08.03.2027",
+   "format": "Reel",
+   "art": "Gerät",
+   "kapitel": "Die KI liest mit",
+   "titel": "So kommt ein Satz von der Website in die Antwort von ChatGPT.",
+   "files": [
+    "28.jpg"
+   ],
+   "cap": "Ein Gast fragt nach einem Hotel am Wasser, das Hunde nimmt und eine gute Küche hat. Die Antwort setzt sich aus Sätzen zusammen, die auf der Website des Hauses stehen.\n\nDas Beispiel stammt von unserer eigenen Seite, das Haus darin ist erfunden.",
+   "film": "Noch aufzunehmen (am Mac, kostenlos): der Abschnitt «Gäste fragen heute eine KI» unserer Website, die Animation läuft von selbst.",
+   "hinweis": ""
+  },
+  {
+   "n": 29,
+   "woche": 10,
+   "tag": "Mi",
+   "datum": "10.03.2027",
+   "format": "Karussell",
+   "art": "Bogenfenster",
+   "kapitel": "Die KI liest mit",
+   "titel": "Zehn Dinge, die wir an einer Hotel-Website prüfen.",
+   "files": [
+    "29.jpg",
+    "29-2.jpg",
+    "29-3.jpg",
+    "29-4.jpg"
+   ],
+   "cap": "Bevor eine Website von uns online geht, läuft sie durch unseren KI-Check. Er prüft zehn Bereiche, zum Beispiel ob KI-Dienste die Seite überhaupt lesen dürfen und ob Zimmer und Preise als Text dastehen.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 30,
+   "woche": 10,
+   "tag": "Fr",
+   "datum": "12.03.2027",
+   "format": "Einzelbild",
+   "art": "Helles Foto",
+   "kapitel": "Die KI liest mit",
+   "titel": "Ein KI-Assistent schlägt in der Regel 3 bis 5 Unterkünfte vor.",
+   "files": [
+    "30.jpg"
+   ],
+   "cap": "KI-Assistenten zeigen in der Regel keine lange Liste mit Hotels. Sie treffen eine Vorauswahl von drei bis fünf Unterkünften, berichtet SRF am 11. Juli 2026.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 31,
+   "woche": 11,
+   "tag": "Mo",
+   "datum": "15.03.2027",
+   "format": "Einzelbild",
+   "art": "Foto mit Titel",
+   "kapitel": "Die KI liest mit",
+   "titel": "Wir fragen KI-Systeme nach Schweizer Hotels.",
+   "files": [
+    "31.jpg"
+   ],
+   "cap": "Unsere KI-Studie 2027 beginnt in der Schweiz. Wir fragen KI-Systeme wie ChatGPT nach Schweizer Hotels und prüfen, ob sie die Häuser nennen und richtig beschreiben.\n\nJedes Haus bekommt danach seine Ergebnisse per Brief.",
+   "film": "",
+   "hinweis": "Der Beitrag nennt bewusst keine Zahl der Häuser (150 oder 200 ist noch offen). Termin hängt am Start der Studie."
+  },
+  {
+   "n": 32,
+   "woche": 11,
+   "tag": "Mi",
+   "datum": "17.03.2027",
+   "format": "Reel",
+   "art": "Foto",
+   "kapitel": "Die KI liest mit",
+   "titel": "Texte auf der Website ändert das Haus selbst.",
+   "files": [
+    "32.jpg"
+   ],
+   "cap": "In «Website bearbeiten» ändert das Team einen Text und veröffentlicht ihn. Er steht danach neu auf der Website, am Rechner und am Handy.\n\nSo bleibt aktuell, was Gäste und KI-Assistenten über das Haus lesen.",
+   "film": "Liegt vor: Werkzeug-Film tide-website.mp4 (Querformat, für das Reel auf 9:16 setzen).",
+   "hinweis": ""
+  },
+  {
+   "n": 33,
+   "woche": 11,
+   "tag": "Fr",
+   "datum": "19.03.2027",
+   "format": "Karussell",
+   "art": "Textfeld",
+   "kapitel": "Die KI liest mit",
+   "titel": "Was die Fachhochschule Westschweiz Hotels empfiehlt.",
+   "files": [
+    "33.jpg",
+    "33-2.jpg",
+    "33-3.jpg",
+    "33-4.jpg",
+    "33-5.jpg"
+   ],
+   "cap": "Zwei Professoren der Fachhochschule Westschweiz haben untersucht, wie Hotels in den Antworten von KI-Assistenten vorkommen. Ihre Empfehlung: die Angaben zum Haus im Format von Schema.org hinterlegen und überall dieselben Informationen führen, von der eigenen Website bis zum Google-Profil.\n\nStudie: Roland Schegg und Jean-Claude Morand, HES-SO Valais-Wallis, Februar 2026. Bericht: Tageskarte, 11. März 2026.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 34,
+   "woche": 12,
+   "tag": "Mo",
+   "datum": "22.03.2027",
+   "format": "Karussell",
+   "art": "Panorama",
+   "kapitel": "Die KI liest mit",
+   "titel": "So läuft unsere KI-Studie ab.",
+   "files": [
+    "34.jpg",
+    "34-2.jpg",
+    "34-3.jpg",
+    "34-4.jpg",
+    "34-5.jpg"
+   ],
+   "cap": "Für die KI-Studie 2027 stellen wir KI-Systemen Fragen nach Hotels in der Schweiz. Wir halten fest, welche Häuser sie nennen und ob die Angaben stimmen. Die Ergebnisse gehen an jedes Haus einzeln, per Brief.",
+   "film": "",
+   "hinweis": "Die Methodik der Studie ist noch Fassung 0.1. Vor dem Posten mit Annas Prüfkriterien abgleichen."
+  },
+  {
+   "n": 35,
+   "woche": 12,
+   "tag": "Mi",
+   "datum": "24.03.2027",
+   "format": "Einzelbild",
+   "art": "Panorama",
+   "kapitel": "Die KI liest mit",
+   "titel": "Und wenn ja, was?",
+   "files": [
+    "35.jpg"
+   ],
+   "cap": "Eine KI kann ein Haus nennen und es trotzdem falsch beschreiben. Deshalb prüfen wir zwei Dinge: ob eine KI ein Haus nennt und ob stimmt, was sie darüber sagt, zum Beispiel die Zahl der Zimmer oder die Zeiten der Küche.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 36,
+   "woche": 12,
+   "tag": "Fr",
+   "datum": "26.03.2027",
+   "format": "Reel",
+   "art": "Panorama",
+   "kapitel": "Die KI liest mit",
+   "titel": "Zimmer und Preise stehen bei TIDE als Text auf der Seite.",
+   "files": [
+    "36.jpg"
+   ],
+   "cap": "Elbzimmer, 38 Quadratmeter, 18 Zimmer, ab 390 Euro die Nacht für zwei Personen mit Frühstück. So steht es auf der Website von TIDE, als Text und nicht in einer PDF.\n\nDas ist einer der zehn Bereiche unseres KI-Checks.",
+   "film": "Noch aufzunehmen (am Mac, kostenlos): die Zimmer-Seite von TIDE von oben nach unten.",
+   "hinweis": ""
+  },
+  {
+   "n": 37,
+   "woche": 13,
+   "tag": "Mo",
+   "datum": "29.03.2027",
+   "format": "Reel",
+   "art": "Gerät",
+   "kapitel": "Die KI liest mit",
+   "titel": "Sticker gestaltet das Haus im Kontrollpanel.",
+   "files": [
+    "37.jpg"
+   ],
+   "cap": "Die Sticker von TIDE holen Logo und Farben aus dem Markenbuch. Im Kontrollpanel gestaltet das Team eigene dazu.",
+   "film": "Liegt vor: Werkzeug-Film tide-sticker.mp4 (Querformat, für das Reel auf 9:16 setzen).",
+   "hinweis": ""
+  },
+  {
+   "n": 38,
+   "woche": 13,
+   "tag": "Mi",
+   "datum": "31.03.2027",
+   "format": "Karussell",
+   "art": "Foto mit Titel",
+   "kapitel": "Die KI liest mit",
+   "titel": "Am Anfang steht ein Gespräch.",
+   "files": [
+    "38.jpg",
+    "38-2.jpg",
+    "38-3.jpg",
+    "38-4.jpg"
+   ],
+   "cap": "Am Anfang steht ein Gespräch. Sie erzählen, womit Ihr Team heute arbeitet. Danach wissen wir, welche Teile für Ihr Haus passen.",
+   "film": "",
+   "hinweis": ""
+  },
+  {
+   "n": 39,
+   "woche": 13,
+   "tag": "Fr",
+   "datum": "02.04.2027",
+   "format": "Einzelbild",
+   "art": "Textfeld",
+   "kapitel": "Die KI liest mit",
+   "titel": "Was liest eine KI über Ihr Haus?",
+   "files": [
+    "39.jpg"
+   ],
+   "cap": "Wird Ihr Hotel von KI gelesen? Und wenn ja, was? Mit dieser Frage beginnt jedes Gespräch mit uns.\n\nSchreiben Sie uns eine Nachricht.",
+   "film": "",
+   "hinweis": ""
+  }
+ ]
+}
