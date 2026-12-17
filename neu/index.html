@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="de">
 <head>
-<meta charset="utf-8">
 <meta name="robots" content="noindex">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Tasty Studios · Instagram Januar bis März 2027</title>
 <style>
@@ -120,30 +120,39 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .plan h2 span{color:#c2ad84}
 .plan .lead{max-width:760px;color:#b9b7b1;font-size:17px;line-height:1.55;margin-top:18px}
 .regeln{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:40px 0 20px}
-.regeln div,.offen div{background:rgba(31,33,59,.55);border:1px solid rgba(235,219,206,.12);border-radius:18px;padding:22px 22px 24px}
-.regeln b,.offen b{display:block;font:400 13px "DM Mono",monospace;letter-spacing:.3em;text-transform:uppercase;color:#9e947f;margin-bottom:12px}
-.regeln strong,.offen strong{display:block;font:600 30px/1.05 Antonio,sans-serif;text-transform:uppercase;color:#f3f0ea;margin-bottom:10px}
-.regeln p,.offen p{font-size:14.5px;line-height:1.5;color:#b9b7b1}
-.kap{margin-top:84px;display:flex;align-items:flex-end;justify-content:space-between;gap:40px;border-bottom:1px solid rgba(235,219,206,.2);padding-bottom:20px}
-.kap h3{font:600 54px/1 Antonio,sans-serif;text-transform:uppercase;color:#f3f0ea}
-.kap h3 span{color:#c2ad84}
-.kap p{max-width:520px;font-size:15.5px;line-height:1.5;color:#b9b7b1;text-align:right}
-.wo{display:grid;grid-template-columns:104px repeat(3,1fr);gap:16px;margin-top:16px;align-items:stretch}
-.wo .wk{font:400 13px/1.6 "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#9e947f;background:rgba(31,33,59,.55);border:1px solid rgba(235,219,206,.12);border-radius:18px;padding:16px 14px;display:flex;flex-direction:column;justify-content:space-between}
-.wo .wk b{display:block;font:600 46px/1 Antonio,sans-serif;letter-spacing:0;color:#c2ad84}
+.regeln div{background:rgba(31,33,59,.55);border:1px solid rgba(235,219,206,.12);border-radius:18px;padding:22px 22px 24px}
+.regeln b{display:block;font:400 13px "DM Mono",monospace;letter-spacing:.3em;text-transform:uppercase;color:#9e947f;margin-bottom:12px}
+.regeln strong{display:block;font:600 30px/1.05 Antonio,sans-serif;text-transform:uppercase;color:#f3f0ea;margin-bottom:10px}
+.regeln p{font-size:14.5px;line-height:1.5;color:#b9b7b1}
+.kal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px;align-items:stretch}
+.mo{background:rgba(31,33,59,.55);border:1px solid rgba(235,219,206,.12);border-radius:18px;padding:24px 16px 20px}
+.mo.lang{grid-row:span 2}
+.mo h3{font:600 46px/1 Antonio,sans-serif;text-transform:uppercase;color:#f3f0ea;padding:0 4px}
+.mo .mk{font:600 24px/1.15 Antonio,sans-serif;text-transform:uppercase;color:#c2ad84;margin-top:8px;padding:0 4px}
+.mo .tg,.mo .wg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 10px}
+.mo .tg{margin-top:20px;padding:11px 0 12px;border-top:1px solid rgba(235,219,206,.2);font:400 13px "DM Mono",monospace;letter-spacing:.2em;text-transform:uppercase;color:#9e947f}
+.mo .tg span{padding-left:4px}
+.kc{display:flex;flex-direction:column;text-align:left;cursor:pointer;min-width:0}
+.kc .d{font:600 21px/1 Antonio,sans-serif;color:#ebdbce;padding:0 4px 8px}
+.kc img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px;display:block;transition:transform .2s}
+.kc:hover img{transform:translateY(-3px)}
+.kc .f{font:400 13px "DM Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:#ebdbce;margin-top:10px;padding:0 4px}
+.kc .f.R{color:#c2ad84}.kc .f.E{color:#9e947f}
+.kc .ti{font-size:13px;line-height:1.35;color:#b9b7b1;padding:0 4px;margin-top:3px;min-height:var(--tih,5.4em);overflow-wrap:break-word}
+.dl{grid-column:1/3;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:auto 1fr;gap:14px 28px;background:rgba(31,33,59,.55);border:1px solid rgba(235,219,206,.12);border-radius:18px;padding:24px 26px}
+.dl>b{grid-column:1/-1;font:400 13px "DM Mono",monospace;letter-spacing:.3em;text-transform:uppercase;color:#9e947f}
+.dl>div{display:flex;flex-direction:column;align-items:flex-start}
+.dl strong{font:600 30px/1.05 Antonio,sans-serif;text-transform:uppercase;color:#f3f0ea}
+.dl p{font-size:14.5px;line-height:1.5;color:#b9b7b1;margin:10px 0 16px}
+.dl a,.post .ld{display:inline-flex;align-items:center;gap:8px;font:400 13px "DM Mono",monospace;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:#111421;background:#ebdbce;border-radius:20px;padding:8px 14px;transition:background .2s}
+.dl a{margin-top:auto}
+.dl a:hover,.post .ld:hover{background:#fff}
+.post .ld{margin-left:auto;padding:6px 12px;letter-spacing:.04em}
 .js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
 .js .rv.in{opacity:1;transform:none}
-.ka{display:grid;grid-template-columns:132px 1fr;grid-template-rows:auto 1fr;align-items:start;gap:18px;background:rgba(17,20,33,.72);border:1px solid rgba(235,219,206,.12);border-radius:18px;padding:14px;text-align:left;cursor:pointer;transition:border-color .2s,transform .2s}
-.ka:hover{border-color:rgba(235,219,206,.4);transform:translateY(-2px)}
-.ka img{width:132px;aspect-ratio:4/5;object-fit:cover;border-radius:10px;display:block}
-.ka .d{font:400 13px "DM Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#9e947f;margin-top:4px}
-.ka .f{display:inline-block;margin-top:10px;font:400 13px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#111421;background:#ebdbce;border-radius:20px;padding:4px 10px}
-.ka .f.R{background:#c2ad84}.ka .f.E{background:transparent;color:#ebdbce;box-shadow:inset 0 0 0 1px rgba(235,219,206,.5)}
-.ka .ti{font:600 25px/1.08 Antonio,sans-serif;text-transform:uppercase;color:#f3f0ea;margin-top:12px}
-.ka .no{font-size:13.5px;line-height:1.42;color:#a4a6ae;margin-top:-4px;padding:0 2px 2px}
-.offen{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
-@media (max-width:1180px){.regeln{grid-template-columns:repeat(2,1fr)}.wo{grid-template-columns:1fr}.wo .wk{flex-direction:row;align-items:baseline;justify-content:flex-start;gap:14px}.offen{grid-template-columns:1fr}.kap{flex-direction:column;align-items:flex-start;gap:12px}.kap p{text-align:left}}
-@media (max-width:760px){.plan{padding:60px 18px 80px;background:var(--ink)}.plan h2{font-size:54px}.regeln{grid-template-columns:1fr}.kap h3{font-size:42px}.ka{grid-template-columns:104px 1fr}.ka img{width:104px}}
+@media (max-width:1180px){.regeln{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:1100px){.kal{grid-template-columns:1fr}.mo.lang{grid-row:auto}.dl{grid-column:auto}}
+@media (max-width:760px){.plan{padding:60px 18px 80px;background:var(--ink)}.plan h2{font-size:54px}.regeln{grid-template-columns:1fr}.mo{padding:22px 12px 18px}.mo .tg,.mo .wg{gap:18px 8px}.kc .ti{hyphens:auto;-webkit-hyphens:auto}.dl{grid-template-columns:1fr;gap:22px}.dl p{margin-bottom:12px}}
 @media (max-width:980px){.stage{gap:48px}.aside{max-width:320px}.aside h1{font-size:44px}}
 @media (max-width:760px){
   .stage{padding:0;gap:0;min-height:100svh}.aside{display:none}.room,.glow,.vignette{display:none}
@@ -157,7 +166,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 <div class="room"><i class="wall"></i><i class="floor"></i></div>
 <div class="glow"></div>
 <div class="vignette"></div>
-<div class="stage">
+<div class="stage" id="feed">
   <div class="aside">
     <img class="logo" src="src/logo/tasty-anker-creme.svg" alt="">
     <div class="eyebrow">Tasty Studios · Instagram 2027</div>
@@ -172,7 +181,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       <b>Format</b><span>1080 × 1350, Raster 3:4</span>
       <b>Stand</b><span>Entwurf vom 17.12.2026</span>
     </div>
-    <div class="links">Antippen öffnet den Beitrag mit Text. Der Plan steht <a href="#plan">weiter unten</a>.<br>Zum Herunterladen: <a href="download/tasty-studios-feed-2027-bilder.zip" download>alle 85 Bilder mit Texten</a> (ZIP, 23 MB) · <a href="download/tasty-studios-feed-2027-fotos-ohne-schrift.zip" download>36 Fotos ohne Schrift</a> (ZIP, 26 MB)</div>
+    <div class="links">Antippen öffnet den Beitrag mit Text. Der Plan steht <a href="#plan">weiter unten</a>.<br>Einzeln herunterladen: Beitrag öffnen, «Bild herunterladen» unter dem Bild.<br>Zum Herunterladen: <a href="download/tasty-studios-feed-2027-bilder.zip" download>alle 85 Bilder mit Texten</a> (ZIP, 23 MB) · <a href="download/tasty-studios-feed-2027-fotos-ohne-schrift.zip" download>36 Fotos ohne Schrift</a> (ZIP, 26 MB)</div>
   </div>
   <div class="devwrap"><div class="device"><div class="screen ig">
     <div class="island"></div>
@@ -212,6 +221,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M12 20s-7-4.4-9.2-8.6A5 5 0 0 1 12 6a5 5 0 0 1 9.2 5.4C19 15.6 12 20 12 20z"/></svg>
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M20 12a8 8 0 1 1-3.3-6.5L21 4l-1.2 4.2A8 8 0 0 1 20 12z"/></svg>
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M21 3 3 10l7 3 3 7z"/></svg>
+          <a class="ld" id="pdl" download><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 21h14"/></svg>Bild herunterladen</a>
         </div>
         <div class="meta" id="pmeta"></div><div class="cap" id="pcap"></div><div class="film" id="pfilm"></div>
         <div class="nx"><button id="prev">‹ neuer</button><span id="ppos"></span><button id="next">älter ›</button></div>
@@ -221,7 +231,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 </div>
 <section class="plan" id="plan">
   <h2>Der Plan. <span>13 Wochen.</span></h2>
-  <p class="lead">Jede Reihe ist eine Woche. Ein Klick auf einen Beitrag öffnet ihn oben im Handy, mit allen Bildern und dem Text.</p>
+  <p class="lead">Drei Monate als Kalender, jede Reihe ist eine Woche. Ein Klick auf einen Beitrag öffnet ihn oben im Handy, mit allen Bildern und dem Text.</p>
   <div class="regeln">
     <div><b>Rhythmus</b><strong>Montag, Mittwoch, Freitag</strong><p>Drei Beiträge pro Woche, vom 4. Januar bis zum 2. April 2027. Eine Woche füllt genau eine Reihe im Profil.</p></div>
     <div><b>Formate</b><strong>Reel, Karussell, Einzelbild</strong><p>Jede Woche kommt jedes Format einmal. Die Reihenfolge rückt jede Woche um einen Tag weiter.</p></div>
@@ -229,19 +239,13 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     <div><b>Schrift und Zeichen</b><strong>Antonio, DM Mono, Anker</strong><p>Titel in der Antonio, Text in der Instrument Sans, kleine Zeilen in der DM Mono. Auf den Farbflächen steht unten der Anker, die Fotos bleiben ohne Zeichen.</p></div>
   </div>
   <div id="wochen"></div>
-  <div class="kap"><h3>Noch <span>offen.</span></h3><p>Drei Punkte, die vor dem Start zu klären sind.</p></div>
-  <div class="offen">
-    <div><b>Reels</b><strong>6 von 13 sind noch aufzunehmen</strong><p>Ein Video und sechs Werkzeug-Filme liegen vor. Sechs Reels sind Aufnahmen unserer Websites und Werkzeuge am Mac, sie kosten nichts.</p></div>
-    <div><b>Annas Videos</b><strong>Acht Skripte liegen mir nicht vor</strong><p>Jedes davon kann den Platz eines Werkzeug-Films übernehmen. Die Titelbilder dafür entstehen im selben Raster.</p></div>
-    <div><b>KI-Studie</b><strong>Zahl der Häuser und Starttermin</strong><p>Die Beiträge vom 15. und 22. März nennen keine Zahl. Sie rücken mit, falls die Studie später beginnt.</p></div>
-  </div>
 </section>
 <script>
 document.documentElement.classList.add('js');
 const $=id=>document.getElementById(id); let ALL=[],FEED=[],cur=0,sl=0;
 const HL=[["Wir",2],["TIDE",9],["KINILAW",20],["Werkzeuge",15],["KI",25],["Studie",34]];
 const IC={Karussell:'<svg class="bd" viewBox="0 0 24 24" fill="#fff"><path d="M7 3h11a3 3 0 0 1 3 3v11h-2V6a1 1 0 0 0-1-1H7z"/><rect x="3" y="7" width="14" height="14" rx="3"/></svg>',Reel:'<svg class="bd" viewBox="0 0 24 24" fill="#fff"><path d="M6 3h12a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3zm4 6v7l6-3.5z"/></svg>',Einzelbild:''};
-const KAP={"Wer wir sind":["Januar ·","Wer wir sind.","Vier Wochen: die Frage an jedes Haus, Hamburg, die zwei Gründer, die vier Teile des Angebots und das Beispielhaus TIDE."],"Was wir bauen":["Februar ·","Was wir bauen.","Vier Wochen: die drei Bündel Marketing, Sales und F&B, die Farben von TIDE, das Restaurant KINILAW, zuletzt die Betreuung."],"Die KI liest mit":["März ·","Die KI liest mit.","Fünf Wochen: was eine KI auf einer Website liest, zwei Zahlen aus fremden Untersuchungen, unser KI-Check und die KI-Studie 2027."]};
+const KAP={"Wer wir sind":["Januar","Wer wir sind.","Vier Wochen: die Frage an jedes Haus, Hamburg, die zwei Gründer, die vier Teile des Angebots und das Beispielhaus TIDE."],"Was wir bauen":["Februar","Was wir bauen.","Vier Wochen: die drei Bündel Marketing, Sales und F&B, die Farben von TIDE, das Restaurant KINILAW, zuletzt die Betreuung."],"Die KI liest mit":["März","Die KI liest mit.","Fünf Wochen: was eine KI auf einer Website liest, zwei Zahlen aus fremden Untersuchungen, unser KI-Check und die KI-Studie 2027."]};
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 fetch('feed.json?v='+Date.now()).then(r=>r.json()).then(d=>{
   ALL=d.posts; FEED=[...ALL].reverse(); $('cnt').textContent=FEED.length;
@@ -249,17 +253,22 @@ fetch('feed.json?v='+Date.now()).then(r=>r.json()).then(d=>{
   $('hl').innerHTML=HL.map(([n,k])=>`<div class="h"><i><img src="thumbs/${ALL[k-1].files[0]}" alt=""></i>${n}</div>`).join('');
   const g=$('grid');
   FEED.forEach((p,i)=>{const t=document.createElement('div');t.className='t';t.innerHTML=`<img src="thumbs/${p.files[0]}" ${i<12?'decoding="sync"':'loading="lazy"'} alt="${esc(p.titel)}">`+IC[p.format];t.onclick=()=>open(i);g.appendChild(t)});
-  let h='',kap='';
-  for(let w=1;w<=13;w++){const ps=ALL.filter(p=>p.woche===w);
-    if(ps[0].kapitel!==kap){kap=ps[0].kapitel;const k=KAP[kap];h+=`<div class="kap"><h3>${k[0]} <span>${k[1]}</span></h3><p>${k[2]}</p></div>`}
-    h+=`<div class="wo"><div class="wk rv"><b>${String(w).padStart(2,'0')}</b><span>Woche<br>ab ${ps[0].datum.slice(0,6)}</span></div>`+ps.map(p=>`<button class="ka rv" data-n="${p.n}"><img src="thumbs/${p.files[0]}" loading="lazy" alt=""><span><span class="d" style="display:block">${p.tag} ${p.datum}</span><span class="f ${p.format[0]}">${p.format}${p.files.length>1?' · '+p.files.length+' Bilder':''}</span><span class="ti" style="display:block">${esc(p.titel)}</span></span><span class="no" style="display:block;grid-column:1/-1">${esc(p.film||p.hinweis||('Titelbild: '+p.art+'. Bild und Text sind fertig.'))}</span></button>`).join('')+'</div>'}
+  const mon=[];ALL.forEach(p=>{let m=mon.find(x=>x.k===p.kapitel);if(!m)mon.push(m={k:p.kapitel,w:[]});if(!m.w.includes(p.woche))m.w.push(p.woche)});
+  const lang=Math.max(...mon.map(m=>m.w.length)),kurz=Math.min(...mon.map(m=>m.w.length));
+  let h='<div class="kal">'+mon.map(m=>{const k=KAP[m.k];return `<div class="mo rv${lang>kurz&&m.w.length===lang?' lang':''}"><h3>${k[0]}</h3><p class="mk">${k[1]}</p><div class="tg"><span>Mo</span><span>Mi</span><span>Fr</span></div><div class="wg">`+ALL.filter(p=>p.kapitel===m.k).map(p=>`<button class="kc" data-n="${p.n}"><span class="d">${p.datum.slice(0,6)}</span><img src="thumbs/${p.files[0]}" loading="lazy" alt=""><span class="f ${p.format[0]}">${p.format}</span><span class="ti">${esc(p.titel)}</span></button>`).join('')+'</div></div>'}).join('')+
+    `<div class="dl rv"><b>Bilder herunterladen</b><div><strong>Jedes Bild einzeln</strong><p>Beitrag öffnen. Unter dem Bild steht «Bild herunterladen», bei einem Karussell für jedes Bild.</p><a href="#feed">Zum Feed</a></div><div><strong>Alle ${ALL.reduce((a,p)=>a+p.files.length,0)} Bilder</strong><p>Als eine Datei, mit den Texten aller ${ALL.length} Beiträge. ZIP, 23 MB.</p><a href="download/tasty-studios-feed-2027-bilder.zip" download>Herunterladen</a></div><div><strong>36 Fotos ohne Schrift</strong><p>Die Fotos aus den Beiträgen, für eigene Bilder in Canva. ZIP, 26 MB.</p><a href="download/tasty-studios-feed-2027-fotos-ohne-schrift.zip" download>Herunterladen</a></div></div></div>`;
   $('wochen').innerHTML=h;
-  document.querySelectorAll('.regeln>div,.offen>div,.kap,.plan h2,.plan .lead').forEach(x=>x.classList.add('rv'));
+  const tih=()=>{const k=$('wochen');k.style.setProperty('--tih','0px');k.style.setProperty('--tih',Math.ceil(Math.max(...[...k.querySelectorAll('.ti')].map(t=>t.getBoundingClientRect().height)))+'px')};
+  tih();addEventListener('resize',tih);document.fonts&&document.fonts.ready.then(tih);
+  k_dl();
+  document.querySelectorAll('.regeln>div,.plan h2,.plan .lead').forEach(x=>x.classList.add('rv'));
   const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -6% 0px'});
   document.querySelectorAll('.rv').forEach((x,i)=>{x.style.transitionDelay=(i%4)*70+'ms';io.observe(x)});
-  document.querySelectorAll('.ka').forEach(b=>b.onclick=()=>{open(FEED.findIndex(p=>p.n==b.dataset.n));document.querySelector('.stage').scrollIntoView({behavior:'smooth'})});
+  document.querySelectorAll('.kc').forEach(b=>b.onclick=()=>{open(FEED.findIndex(p=>p.n==b.dataset.n));document.querySelector('.stage').scrollIntoView({behavior:'smooth'})});
 });
+function k_dl(){document.querySelector('.dl a[href="#feed"]').onclick=e=>{e.preventDefault();$('feed').scrollIntoView({behavior:'smooth'})}}
 function show(){const p=FEED[cur];$('pimg').src='posts/'+p.files[sl];const m=p.files.length>1;
+  $('pdl').href='posts/'+p.files[sl];$('pdl').download='tasty-studios-beitrag-'+String(p.n).padStart(2,'0')+(m?'-bild-'+(sl+1):'')+'.jpg';
   $('scnt').style.display=m?'block':'none';$('scnt').textContent=(sl+1)+'/'+p.files.length;
   $('dots').innerHTML=m?p.files.map((_,i)=>`<i class="${i===sl?'on':''}" data-i="${i}"></i>`).join(''):'';
   $('sl').style.display=m&&sl>0?'flex':'none';$('sr').style.display=m&&sl<p.files.length-1?'flex':'none';
